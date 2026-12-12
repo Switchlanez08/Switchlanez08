@@ -74,8 +74,6 @@ Passes through local `.ttml` sidecar lyrics, `.mp4` motion covers, and `ITUNESAD
 
 | Area | Tools |
 
-| :--- | :--- |
-
 | **Languages** | Kotlin, C#, Java, XML, Python |
 
 | **Mobile** | Jetpack Compose, Android SDK, Media3, Android Studio |
